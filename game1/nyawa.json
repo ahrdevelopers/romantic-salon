@@ -1,0 +1,245 @@
+{
+"frames": {
+	"nyawa0001.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0002.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0003.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0004.png": {
+		"frame": {"x":168, "y":405, "w":74, "h":66},
+		"spriteSourceSize": {"x":41,"y":9,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0005.png": {
+		"frame": {"x":145, "y":49, "w":76, "h":68},
+		"spriteSourceSize": {"x":40,"y":8,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0006.png": {
+		"frame": {"x":104, "y":266, "w":78, "h":71},
+		"spriteSourceSize": {"x":39,"y":6,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0007.png": {
+		"frame": {"x":127, "y":153, "w":76, "h":68},
+		"spriteSourceSize": {"x":40,"y":8,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0008.png": {
+		"frame": {"x":168, "y":338, "w":74, "h":66},
+		"spriteSourceSize": {"x":41,"y":9,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0009.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0010.png": {
+		"frame": {"x":168, "y":405, "w":74, "h":66},
+		"spriteSourceSize": {"x":41,"y":9,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0011.png": {
+		"frame": {"x":145, "y":49, "w":76, "h":68},
+		"spriteSourceSize": {"x":40,"y":8,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0012.png": {
+		"frame": {"x":104, "y":266, "w":78, "h":71},
+		"spriteSourceSize": {"x":39,"y":6,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0013.png": {
+		"frame": {"x":127, "y":153, "w":76, "h":68},
+		"spriteSourceSize": {"x":40,"y":8,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0014.png": {
+		"frame": {"x":168, "y":338, "w":74, "h":66},
+		"spriteSourceSize": {"x":41,"y":9,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0015.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0016.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0017.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0018.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0019.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0020.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0021.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0022.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0023.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0024.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0025.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0026.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0027.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0028.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0029.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0030.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0031.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0032.png": {
+		"frame": {"x":204, "y":118, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0033.png": {
+		"frame": {"x":243, "y":352, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0034.png": {
+		"frame": {"x":243, "y":287, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":6,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0035.png": {
+		"frame": {"x":222, "y":0, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":3,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0036.png": {
+		"frame": {"x":183, "y":222, "w":71, "h":64},
+		"spriteSourceSize": {"x":43,"y":0,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0037.png": {
+		"frame": {"x":88, "y":389, "w":79, "h":63},
+		"spriteSourceSize": {"x":38,"y":4,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0038.png": {
+		"frame": {"x":0, "y":389, "w":87, "h":62},
+		"spriteSourceSize": {"x":34,"y":7,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0039.png": {
+		"frame": {"x":0, "y":327, "w":95, "h":61},
+		"spriteSourceSize": {"x":30,"y":10,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0040.png": {
+		"frame": {"x":0, "y":266, "w":103, "h":60},
+		"spriteSourceSize": {"x":26,"y":14,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0041.png": {
+		"frame": {"x":0, "y":208, "w":115, "h":57},
+		"spriteSourceSize": {"x":20,"y":27,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0042.png": {
+		"frame": {"x":0, "y":153, "w":126, "h":54},
+		"spriteSourceSize": {"x":15,"y":40,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0043.png": {
+		"frame": {"x":0, "y":100, "w":135, "h":52},
+		"spriteSourceSize": {"x":11,"y":53,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0044.png": {
+		"frame": {"x":0, "y":49, "w":144, "h":50},
+		"spriteSourceSize": {"x":7,"y":68,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0045.png": {
+		"frame": {"x":0, "y":0, "w":152, "h":48},
+		"spriteSourceSize": {"x":3,"y":83,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0046.png": {
+		"frame": {"x":0, "y":473, "w":1, "h":1},
+		"spriteSourceSize": {"x":-2,"y":-2,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	},
+	"nyawa0047.png": {
+		"frame": {"x":0, "y":453, "w":20, "h":19},
+		"spriteSourceSize": {"x":68,"y":32,"w":158,"h":144},
+		"sourceSize": {"w":158,"h":144}
+	}
+
+},
+"meta": {
+	"image": "nyawa.png",
+	"size": {"w": 512, "h": 512},
+	"scale": "1"
+}
+}

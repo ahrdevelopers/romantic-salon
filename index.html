@@ -1,0 +1,98 @@
+<!-- 1765018584950 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="./patch/_cloner-v3-38.js"></script>
+<script src="./patch/_cloner-monitor-v1-13.js?/y8=dressupgames/romantic-salon/"></script>
+<script src="./patch/y8/_cloner.js"></script>
+
+	
+	<meta charset="utf-8">
+	
+	<title>Romantic Salon</title>
+	
+	<meta id="viewport" name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	
+	
+	<link rel="shortcut icon" type="image/png" href="./favicon.png">
+	
+	
+	<script type="text/javascript" src="./lib/howler.min.js"></script>
+	<script type="text/javascript" src="./lib/pako.min.js"></script>
+	<script type="text/javascript" src="./lib/FileSaver.min.js"></script>
+	<script type="text/javascript" src="./romantic_salon.js"></script>
+	
+	<script>
+		window.addEventListener ("touchmove", function (event) { event.preventDefault (); }, { capture: false, passive: false });
+		if (typeof window.devicePixelRatio != 'undefined' && window.devicePixelRatio > 2) {
+			var meta = document.getElementById ("viewport");
+			meta.setAttribute ('content', 'width=device-width, initial-scale=' + (2 / window.devicePixelRatio) + ', user-scalable=no');
+		}
+	</script>
+	
+	<style>
+		html,body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+		#openfl-content { background: #000000; width: 100%; height: 100%; }
+		@font-face {
+			font-family: 'Bombardier';
+			src: url('fonts/bombardier.eot?#iefix') format('embedded-opentype'),
+			url('fonts/bombardier.woff') format('woff'),
+			url('fonts/bombardier.ttf') format('truetype'),
+			url('fonts/bombardier.svg#Bombardier') format('svg');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'LondrinaSolid-Regular';
+			src: url('fonts/LondrinaSolid-Regular.eot?#iefix') format('embedded-opentype'),
+			url('fonts/LondrinaSolid-Regular.woff') format('woff'),
+			url('fonts/LondrinaSolid-Regular.ttf') format('truetype'),
+			url('fonts/LondrinaSolid-Regular.svg#LondrinaSolid-Regular') format('svg');
+			font-weight: normal;
+			font-style: normal;
+		}
+		#contentElement {
+			position:absolute;
+			width: 100%;
+			height: 100%;
+			background-color:rgba(0,0,0,0.5);
+			overflow: hidden;
+			z-index:0;
+		}		
+		#contentElement>div {
+			top:50%;
+			left:50%;
+		}
+	</style>
+	
+<script src="./patch/y8/prevent-keys.js?https://img.y8.com/prevent-keys.js"></script></head>
+<body style= "margin: 0px; padding: 0px; overflow: hidden;">
+	<noscript>This webpage makes extensive use of JavaScript. Please enable JavaScript in your web browser to view this page.</noscript>
+	<div id="contentElement"></div>
+	<div id="openfl-content"></div>
+	<script type="text/javascript" src="./ads.js"></script>		
+	<script>
+		var pauseGame  = function() {};
+		var resumeGame = function() {};
+		window.onload = function() {
+			var body = document.getElementsByTagName("body")[0];
+			var script = document.createElement("script"); 
+
+			script.setAttribute("type", "text/javascript");
+			script.setAttribute("src", "./patch/google/js/sdkloader/ima3.js?//imasdk.googleapis.com/js/sdkloader/ima3.js");
+
+			body.addEventListener("load", function(event) {
+				if (event.target.nodeName === "SCRIPT") {
+					setUpIMA();
+				}
+			}, true);
+			body.appendChild(script); 
+		}		
+	</script>
+	<script type="text/javascript">
+		lime.embed ("romantic_salon", "openfl-content", 0, 0, { parameters: {} });
+	</script>
+	
+</body>
+</html>
